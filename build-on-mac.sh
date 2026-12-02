@@ -66,6 +66,8 @@ do
     -I${SYSROOT}/usr/include \
     -L${SYSROOT}/usr/lib \
     -F${SYSROOT}/System/Library/Frameworks \
+    -O3 \
+    -DNDEBUG \
     "
 
     ./autogen.sh
