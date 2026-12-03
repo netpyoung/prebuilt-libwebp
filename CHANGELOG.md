@@ -2,6 +2,12 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
+## [0.0.18]
+
+- libwebp tag v1.6.0
+- #5 Added same optimization flags (03/DNDEBUG) to build-on-mac.sh that exist on build-on-mac-xcframework.zsh
+
+
 ## [0.0.17]
 
 - libwebp tag v1.6.0
